@@ -34,3 +34,11 @@ console.log(nombre); // 'Desconocido'
 const sumarTres = ([primero, segundo, tercero]) => primero + segundo + tercero;
 
 console.log(sumarTres([4, 5, 6, 7])); // 15
+
+/**
+ * Ejercicio 5: Desestructuración con Rest para obtener elementos restantes
+ * Escribe una función que retorne todos los elementos excepto el primero de un array.
+ */
+const sinPrimero = ([primero, ...restantes]) => restantes;
+
+console.log(sinPrimero([1, 2, 3, 4])); // [2, 3, 4]
