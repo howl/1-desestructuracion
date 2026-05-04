@@ -72,3 +72,13 @@ const { profesion, pais: pais2 } = detalles;
 
 console.log({ nombre3, edad2, profesion, pais2 });
 // { nombre: 'Ana', edad: 28, profesion: 'Ingeniera', pais: 'España' }
+
+/**
+ * Ejercicio 8: Desestructuración en funciones
+ * Desestructura el objeto config en una función llamada conectar para extraer host y port.
+ */
+const config = { host: "localhost", port: 8080 };
+
+const conectar = ({ host, port }) => `Conectando a ${host} en el puerto ${port}`;
+
+console.log(conectar(config)); // Conectando a localhost en el puerto 8080
