@@ -42,3 +42,20 @@ console.log(sumarTres([4, 5, 6, 7])); // 15
 const sinPrimero = ([primero, ...restantes]) => restantes;
 
 console.log(sinPrimero([1, 2, 3, 4])); // [2, 3, 4]
+
+/**
+ * Ejercicio 6: Desestructurar un objeto anidado
+ * Extrae las propiedades nombre y pais de la variable persona.
+ */
+const persona2 = {
+  nombre: "Roberto",
+  direccion: {
+    ciudad: "Quito",
+    pais: "Ecuador",
+  },
+};
+
+const { nombre: nombre2, direccion: { pais } } = persona2;
+
+console.log(nombre2); // 'Roberto'
+console.log(pais); // 'Ecuador'
