@@ -59,3 +59,16 @@ const { nombre: nombre2, direccion: { pais } } = persona2;
 
 console.log(nombre2); // 'Roberto'
 console.log(pais); // 'Ecuador'
+
+/**
+ * Ejercicio 7: Desestructuración de múltiples objetos
+ * Desestructura dos objetos y combina sus propiedades en uno solo.
+ */
+const persona3 = { nombre: "Ana", edad: 28 };
+const detalles = { profesion: "Ingeniera", pais: "España" };
+
+const { nombre: nombre3, edad: edad2 } = persona3;
+const { profesion, pais: pais2 } = detalles;
+
+console.log({ nombre3, edad2, profesion, pais2 });
+// { nombre: 'Ana', edad: 28, profesion: 'Ingeniera', pais: 'España' }
