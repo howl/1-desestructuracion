@@ -16,3 +16,13 @@ console.log(b); // 5
 const segundoElemento = ([primero, segundo, tercero, cuarto]) => segundo;
 
 console.log(segundoElemento([1, 2, 3, 4])); // 2
+
+/**
+ * Ejercicio 3: Desestructuración de un objeto con valores por defecto
+ * Extrae la propiedad nombre de un objeto. Si no está presente, asigna el valor 'Desconocido'.
+ */
+const persona = { edad: 25 };
+
+const { nombre = 'Desconocido', edad } = persona;
+
+console.log(nombre); // 'Desconocido'
