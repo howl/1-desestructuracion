@@ -8,3 +8,11 @@ let a = 5, b = 10;
 
 console.log(a); // 10
 console.log(b); // 5
+
+/**
+ * Ejercicio 2: Obtener el segundo elemento de un array
+ * Escribe una función que retorne el segundo elemento de un array.
+ */
+const segundoElemento = ([primero, segundo, tercero, cuarto]) => segundo;
+
+console.log(segundoElemento([1, 2, 3, 4])); // 2
