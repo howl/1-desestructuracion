@@ -26,3 +26,11 @@ const persona = { edad: 25 };
 const { nombre = 'Desconocido', edad } = persona;
 
 console.log(nombre); // 'Desconocido'
+
+/**
+ * Ejercicio 4: Sumar elementos de un array desestructurado
+ * Crea una función que Desestructura un array con al menos 3 elementos y devuelve la suma de los primeros tres.
+ */
+const sumarTres = ([primero, segundo, tercero]) => primero + segundo + tercero;
+
+console.log(sumarTres([4, 5, 6, 7])); // 15
