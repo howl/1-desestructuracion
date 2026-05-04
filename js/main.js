@@ -82,3 +82,13 @@ const config = { host: "localhost", port: 8080 };
 const conectar = ({ host, port }) => `Conectando a ${host} en el puerto ${port}`;
 
 console.log(conectar(config)); // Conectando a localhost en el puerto 8080
+
+/**
+ * Ejercicio 9: Desestructurar un array de objetos
+ * Extrae el nombre del segundo objeto en un array.
+ */
+const personas = [{ nombre: "Juan" }, { nombre: "Pedro" }];
+
+const [, { nombre: nombre4 }] = personas;
+
+console.log(nombre4); // 'Pedro'
